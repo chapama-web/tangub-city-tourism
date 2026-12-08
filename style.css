@@ -1,0 +1,3631 @@
+
+/* =========================================
+   GENERAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================================
+   HEADER AND TOURISM BANNER
+========================================= */
+
+.main-header {
+    width: 100%;
+    position: relative;
+}
+
+.banner {
+    width: 100%;
+    position: relative;
+    overflow: visible;
+}
+
+.banner-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   PHILIPPINE STANDARD TIME
+========================================= */
+
+.standard-time {
+    position: absolute;
+    top: 12px;
+    right: 25px;
+    text-align: right;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px #000000;
+    z-index: 5;
+}
+
+.standard-time p {
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+
+/* =========================================
+   MAIN NAVIGATION
+========================================= */
+
+.main-navigation {
+    position: absolute;
+    bottom: 0;
+    right: 5%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    z-index: 10;
+}
+
+.nav-link {
+    display: block;
+    padding: 12px 16px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: color 0.3s ease, background 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ff9d00;
+}
+
+
+/* =========================================
+   DROPDOWN NAVIGATION
+========================================= */
+
+.nav-dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background-color: #f76f20;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    border-top: 3px solid #ffffff;
+    z-index: 100;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 11px 15px;
+    color: #333333;
+    font-size: 13px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f3f3f3;
+    color: #e98200;
+}
+
+.nav-dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+
+/* =========================================
+   HOMEPAGE WELCOME SECTION
+========================================= */
+
+.welcome-section {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 65px 25px;
+    text-align: center;
+}
+
+.welcome-section h1 {
+    color: #8f0000;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #666666;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.main-footer {
+    background-color: #f76f20;
+    color: #ffffff;
+    margin-top: 40px;
+}
+
+.footer-content {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 45px 25px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 45px;
+}
+
+.footer-content h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.footer-content h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #d60d0d;
+}
+
+.footer-about p,
+.footer-contact p {
+    color: #f7f5f5;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-contact a {
+    display: block;
+    color: #cccccc;
+    font-size: 13px;
+    margin-bottom: 9px;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #d83808;
+}
+
+
+/* =========================================
+   FOOTER COPYRIGHT
+========================================= */
+
+.footer-bottom {
+    background-color: #b9b9b9;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+.footer-bottom p {
+    color: #070505;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .main-navigation {
+        right: 0;
+        gap: 0;
+    }
+
+    .nav-link {
+        padding: 10px 9px;
+        font-size: 12px;
+    }
+
+    .footer-content {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .main-navigation {
+        position: relative;
+        width: 100%;
+        background-color: #900000;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-link {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .dropdown-menu {
+        min-width: 160px;
+    }
+
+    .standard-time {
+        top: 5px;
+        right: 10px;
+        font-size: 9px;
+    }
+
+    .standard-time p {
+        font-size: 10px;
+    }
+
+    .welcome-section {
+        padding: 40px 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 27px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+
+/* =========================================
+   ABOUT TANGUB - QUICK FACTS
+========================================= */
+
+.quick-facts-page {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 45px 25px 70px;
+    color: #333;
+}
+
+/* PAGE INTRODUCTION */
+
+.facts-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.facts-heading h1 {
+    color: #900000;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.facts-heading p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* SECTION HEADINGS */
+
+.facts-section {
+    margin-bottom: 65px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 17px;
+    margin-bottom: 28px;
+}
+
+.section-number {
+    background: #900000;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    min-width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.section-heading h2 {
+    color: #900000;
+    font-size: 25px;
+    margin: 0 0 5px;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+.subsection-title {
+    color: #900000;
+    font-size: 19px;
+    margin: 35px 0 18px;
+}
+
+/* DEMOGRAPHY */
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.fact-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 23px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.fact-card h3 {
+    color: #555;
+    font-size: 15px;
+    margin: 0 0 14px;
+}
+
+.fact-value {
+    color: #900000;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0 0 7px;
+}
+
+.fact-card p {
+    font-size: 13px;
+    color: #777;
+    margin: 4px 0;
+}
+
+.fact-card .fact-secondary {
+    color: #555;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.population-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.highlight-card {
+    background: #fff5ed;
+    border-left: 5px solid #f36b21;
+    border-radius: 8px;
+    padding: 22px;
+}
+
+.highlight-card h3 {
+    color: #777;
+    font-size: 14px;
+    margin: 0 0 8px;
+}
+
+.highlight-card h4 {
+    color: #900000;
+    font-size: 20px;
+    margin: 0 0 8px;
+}
+
+.highlight-card p {
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0 0 7px;
+}
+
+.highlight-card span {
+    color: #777;
+    font-size: 13px;
+}
+
+/* EDUCATION */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.education-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.education-card h3 {
+    color: #900000;
+    font-size: 17px;
+    margin: 0 0 18px;
+}
+
+.education-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.education-row:last-child {
+    border-bottom: none;
+}
+
+.education-row strong {
+    color: #900000;
+}
+
+.tertiary-schools {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.tertiary-schools div {
+    background: #f8f8f8;
+    border-left: 4px solid #f36b21;
+    padding: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.enrollment-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.enrollment-card {
+    background: #900000;
+    color: white;
+    padding: 20px;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.enrollment-card span {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.enrollment-card strong {
+    font-size: 27px;
+}
+
+.enrollment-card small {
+    color: #ffd6c0;
+}
+
+/* HEALTH TABLE */
+
+.health-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.facts-table th {
+    background: #900000;
+    color: white;
+    text-align: left;
+    padding: 15px;
+    font-size: 14px;
+}
+
+.facts-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.facts-table tr:nth-child(even) {
+    background: #f8f8f8;
+}
+
+.facts-table td:last-child {
+    font-weight: bold;
+    color: #900000;
+}
+
+.ratio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.ratio-card {
+    background: #fff5ed;
+    padding: 22px;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ratio-card span {
+    color: #666;
+    font-size: 13px;
+}
+
+.ratio-card strong {
+    color: #900000;
+    font-size: 24px;
+}
+
+.health-facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+}
+
+.facility-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    padding: 20px 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.facility-card strong {
+    color: #900000;
+    font-size: 30px;
+}
+
+.facility-card span {
+    color: #666;
+    font-size: 13px;
+}
+
+/* BASIC UTILITIES */
+
+.utilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.utility-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    border: 1px solid #eee;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.utility-card h3 {
+    color: #555;
+    font-size: 16px;
+}
+
+.utility-card strong {
+    display: block;
+    color: #900000;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.utility-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* INFRASTRUCTURE */
+
+.infrastructure-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.infrastructure-card {
+    background: #f8f8f8;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.infrastructure-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.infrastructure-card h3 {
+    color: #900000;
+    font-size: 20px;
+}
+
+.infrastructure-card > strong {
+    color: #f36b21;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.infrastructure-card p,
+.infrastructure-card li {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.road-total {
+    background: #900000;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.road-total strong {
+    font-size: 27px;
+}
+
+.road-list {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 10px 22px;
+}
+
+.road-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.road-row:last-child {
+    border-bottom: none;
+}
+
+.road-row strong {
+    color: #900000;
+    white-space: nowrap;
+}
+
+/* ECONOMICS */
+
+.economic-ranking {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ranking-row {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    background: #f8f8f8;
+    padding: 14px 18px;
+    border-radius: 8px;
+}
+
+.ranking-number {
+    background: #900000;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.ranking-row strong {
+    color: #444;
+}
+
+.industries-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.industry-card {
+    background: #fff5ed;
+    padding: 22px;
+    border-radius: 9px;
+    border-top: 4px solid #f36b21;
+}
+
+.industry-card h3 {
+    color: #900000;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.industry-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 800px) {
+
+    .facts-grid,
+    .education-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .enrollment-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .health-facilities-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .industries-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 550px) {
+
+    .quick-facts-page {
+        padding: 30px 16px 50px;
+    }
+
+    .facts-heading h1 {
+        font-size: 27px;
+    }
+
+    .facts-heading p {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .facts-grid,
+    .population-highlights,
+    .education-grid,
+    .tertiary-schools,
+    .enrollment-grid,
+    .ratio-grid,
+    .health-facilities-grid,
+    .utilities-grid,
+    .infrastructure-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fact-value {
+        font-size: 27px;
+    }
+
+    .road-total {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .road-row {
+        font-size: 13px;
+    }
+
+    .road-row strong {
+        font-size: 13px;
+    }
+
+    .facts-table {
+        min-width: 480px;
+    }
+
+}
+
+
+/* =========================================
+   HISTORY OF TANGUB
+========================================= */
+
+.history-page {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 45px 25px 75px;
+    color: #333;
+}
+
+/* PAGE HEADING */
+
+.history-heading {
+    text-align: center;
+    padding: 25px 10px 45px;
+}
+
+.history-label {
+    color: #f36b21;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.history-heading h1 {
+    color: #900000;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.history-heading p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* INTRODUCTION */
+
+.history-intro {
+    background: #fff5ed;
+    border-left: 5px solid #f36b21;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 55px;
+}
+
+.history-intro h2 {
+    color: #900000;
+    font-size: 24px;
+    margin: 0 0 18px;
+}
+
+.history-intro p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.history-intro p:last-child {
+    margin-bottom: 0;
+}
+
+/* SECTION HEADINGS */
+
+.history-gallery,
+.history-timeline-section {
+    margin-bottom: 65px;
+}
+
+.history-gallery h2,
+.history-timeline-section > h2 {
+    color: #900000;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.history-section-description {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* PHOTO GALLERY */
+
+.history-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.history-photo {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+}
+
+.history-photo img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    background: #eee;
+}
+
+.history-photo figcaption {
+    padding: 17px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.history-photo figcaption strong {
+    color: #900000;
+    font-size: 16px;
+}
+
+.history-photo figcaption span {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* TIMELINE */
+
+.history-timeline {
+    position: relative;
+    margin-top: 35px;
+}
+
+.history-timeline::before {
+    content: "";
+    position: absolute;
+    left: 89px;
+    top: 12px;
+    bottom: 15px;
+    width: 3px;
+    background: #f2c4aa;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 30px;
+    position: relative;
+    margin-bottom: 45px;
+}
+
+.timeline-year {
+    background: #900000;
+    color: white;
+    height: fit-content;
+    padding: 13px 7px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 3px 9px rgba(0,0,0,0.12);
+}
+
+.timeline-content {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 27px;
+    box-shadow: 0 3px 13px rgba(0,0,0,0.05);
+}
+
+.timeline-content h3 {
+    color: #900000;
+    font-size: 21px;
+    margin: 0 0 15px;
+}
+
+.timeline-content p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.timeline-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* TIMELINE PHOTOS */
+
+.timeline-photo {
+    margin: 25px 0;
+    background: #f8f8f8;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.timeline-photo img {
+    display: block;
+    width: 100%;
+    max-height: 390px;
+    object-fit: contain;
+    background: #eee;
+}
+
+.timeline-photo figcaption {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.timeline-photo figcaption strong {
+    color: #900000;
+    font-size: 15px;
+}
+
+.timeline-photo figcaption span {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* HIGHLIGHT BOXES */
+
+.history-highlight {
+    background: #fff5ed;
+    border-left: 4px solid #f36b21;
+    padding: 20px;
+    border-radius: 7px;
+    margin-top: 22px;
+}
+
+.history-highlight > strong {
+    display: block;
+    color: #900000;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.history-highlight p {
+    margin: 0;
+}
+
+.cityhood-highlight {
+    background: #900000;
+    border-left: 4px solid #f36b21;
+}
+
+.cityhood-highlight span {
+    display: block;
+    color: #ffd5bd;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.cityhood-highlight > strong,
+.cityhood-highlight p {
+    color: white;
+}
+
+/* BARANGAY LIST */
+
+.barrios-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+    margin: 18px 0;
+}
+
+.barrios-list span {
+    background: #fff5ed;
+    color: #900000;
+    padding: 11px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* HISTORICAL PHOTO PAIR */
+
+.timeline-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.timeline-gallery .history-photo img {
+    height: 220px;
+}
+
+/* FINAL MESSAGE */
+
+.history-final-message {
+    background: #900000;
+    color: white;
+    padding: 25px;
+    border-radius: 9px;
+    margin-top: 22px;
+}
+
+.history-final-message h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.history-final-message p {
+    color: #fff0e8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 750px) {
+
+    .history-gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .barrios-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 550px) {
+
+    .history-page {
+        padding: 25px 16px 50px;
+    }
+
+    .history-heading h1 {
+        font-size: 28px;
+    }
+
+    .history-heading p {
+        font-size: 14px;
+    }
+
+    .history-intro {
+        padding: 22px;
+    }
+
+    .history-intro h2 {
+        font-size: 21px;
+    }
+
+    .history-intro p {
+        font-size: 14px;
+    }
+
+    .history-gallery h2,
+    .history-timeline-section > h2 {
+        font-size: 23px;
+    }
+
+    .history-timeline::before {
+        left: 0;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-left: 18px;
+        margin-bottom: 35px;
+    }
+
+    .timeline-year {
+        width: fit-content;
+        min-width: 85px;
+        padding: 10px 15px;
+    }
+
+    .timeline-content {
+        padding: 20px;
+    }
+
+    .timeline-content h3 {
+        font-size: 19px;
+    }
+
+    .history-photo img {
+        height: 220px;
+    }
+
+    .timeline-photo img {
+        max-height: 280px;
+    }
+
+}
+
+
+/* ========================================
+   CITY SEAL PAGE
+======================================== */
+
+.city-seal-page {
+    background-color: #f4f4f4;
+    padding: 30px 20px 60px;
+    min-height: 100vh;
+}
+
+.seal-content {
+    max-width: 940px;
+    margin: 0 auto;
+    color: #111;
+    font-family: Arial, sans-serif;
+}
+
+/* Official City Seal */
+
+.seal-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.seal-image-container img {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Page Heading */
+
+.seal-content h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #006400;
+    margin: 5px 0 8px;
+}
+
+/* Ordinance Link */
+
+.ordinance-link {
+    display: block;
+    text-align: center;
+    color: #0085c7;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.ordinance-link:hover {
+    color: #f36b21;
+    text-decoration: underline;
+}
+
+/* Numbered Explanations */
+
+.seal-elements {
+    padding-left: 25px;
+    margin: 0;
+}
+
+.seal-elements > li {
+    padding-left: 10px;
+    margin-bottom: 32px;
+    font-size: 13px;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.seal-elements > li::marker {
+    font-size: 13px;
+}
+
+/* Lettered Color Explanations */
+
+.seal-color-elements {
+    padding-left: 30px;
+    margin-top: 12px;
+}
+
+.seal-color-elements li {
+    padding-left: 8px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .city-seal-page {
+        padding: 25px 16px 40px;
+    }
+
+    .seal-image-container img {
+        width: 180px;
+    }
+
+    .seal-content h2 {
+        font-size: 14px;
+    }
+
+    .ordinance-link {
+        font-size: 12px;
+    }
+
+    .seal-elements {
+        padding-left: 22px;
+    }
+
+    .seal-elements > li {
+        padding-left: 7px;
+        margin-bottom: 25px;
+        font-size: 13px;
+    }
+
+    .seal-color-elements {
+        padding-left: 24px;
+    }
+
+    .seal-color-elements li {
+        padding-left: 5px;
+    }
+}
+
+
+/* ========================================
+   CITY PROFILE PAGE
+======================================== */
+
+.city-profile-page {
+    background: #f5f5f5;
+    padding: 40px 20px 65px;
+    min-height: 100vh;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+/* PAGE HEADING */
+
+.profile-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.profile-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #900000;
+    margin: 0 0 12px;
+}
+
+.profile-heading-line {
+    width: 75px;
+    height: 4px;
+    background: #f36b21;
+    margin: auto;
+    border-radius: 5px;
+}
+
+/* VISION AND MISSION */
+
+.vision-mission-section {
+    max-width: 1050px;
+    margin: 0 auto 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.vision-card,
+.mission-card {
+    background: white;
+    padding: 25px 28px;
+    border-radius: 8px;
+    border-top: 5px solid #900000;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.vision-card h2,
+.mission-card h2 {
+    color: #900000;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 0 0 15px;
+    text-transform: uppercase;
+}
+
+.vision-card p,
+.mission-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+    text-align: justify;
+}
+
+/* GENERAL PROFILE SECTIONS */
+
+.profile-section {
+    max-width: 1050px;
+    margin: 0 auto 35px;
+    background: white;
+    padding: 28px 32px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.profile-section > h2 {
+    color: #900000;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f36b21;
+}
+
+.profile-section > p {
+    font-size: 14px;
+    line-height: 1.85;
+    text-align: justify;
+    margin: 0 0 16px;
+}
+
+/* CITY FACTS */
+
+.city-facts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.city-fact {
+    background: #f8f4f2;
+    border-left: 4px solid #f36b21;
+    padding: 15px 18px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.city-fact span,
+.regional-fact span {
+    font-size: 11px;
+    color: #900000;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.city-fact strong,
+.regional-fact strong {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* PROFILE IMAGES */
+
+.profile-image {
+    margin: 25px auto 5px;
+    text-align: center;
+}
+
+.profile-image img {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    max-height: 450px;
+    object-fit: contain;
+    margin: auto;
+    border-radius: 5px;
+}
+
+.profile-image figcaption {
+    margin-top: 9px;
+    font-size: 12px;
+    color: #777;
+    font-style: italic;
+}
+
+/* REGIONAL SETTING */
+
+.regional-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.regional-facts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.regional-fact {
+    background: #f8f4f2;
+    border-left: 3px solid #f36b21;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border-radius: 4px;
+}
+
+.regional-image {
+    margin: 0;
+}
+
+.regional-image img {
+    max-height: 350px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .city-profile-page {
+        padding: 30px 15px 45px;
+    }
+
+    .profile-heading h1 {
+        font-size: 27px;
+    }
+
+    .vision-mission-section {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .profile-section {
+        padding: 22px 18px;
+        margin-bottom: 22px;
+    }
+
+    .profile-section > h2 {
+        font-size: 18px;
+    }
+
+    .regional-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .regional-image {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .city-facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .regional-facts {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .vision-card,
+    .mission-card {
+        padding: 20px;
+    }
+
+    .profile-section > p {
+        font-size: 13px;
+    }
+}
+
+
+/* ========================================
+   CITY MAP PAGE
+======================================== */
+
+.city-map-page {
+    background: #f0f0f0;
+    padding: 25px 4% 50px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* MAP HEADING */
+
+.map-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #900000;
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+.map-heading hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin-bottom: 17px;
+}
+
+/* VISIT TANGUB */
+
+.visit-tangub {
+    font-size: 13px;
+    font-weight: bold;
+    color: #111;
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+/* GOOGLE MAP */
+
+.google-map-container {
+    position: relative;
+    width: 100%;
+    height: 340px;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.google-map-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* OPEN IN MAPS BUTTON */
+
+.open-maps-button {
+    position: absolute;
+    z-index: 2;
+    top: 10px;
+    left: 10px;
+    background: white;
+    color: #0875d1;
+    text-decoration: none;
+    font-size: 11px;
+    padding: 8px 11px;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.open-maps-button:hover {
+    background: #f2f2f2;
+    color: #0056a8;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .city-map-page {
+        padding: 22px 16px 40px;
+    }
+
+    .map-heading h1 {
+        font-size: 30px;
+    }
+
+    .google-map-container {
+        height: 300px;
+    }
+
+}
+
+
+/* =========================================
+   WHERE TO GO PAGE
+========================================= */
+
+.where-to-go {
+    background: #fff;
+    color: #333;
+    padding-bottom: 60px;
+}
+
+.destination-intro {
+    background: linear-gradient(120deg, #650000, #a32222);
+    padding: 65px 20px;
+    color: white;
+    text-align: center;
+}
+
+.destination-intro-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.destination-eyebrow,
+.destination-section-heading span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.destination-intro h2 {
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.destination-intro p {
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+.featured-destination,
+.other-destinations {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+.destination-section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.destination-section-heading span {
+    color: #a32222;
+}
+
+.destination-section-heading h2 {
+    font-size: 30px;
+    margin: 8px 0;
+    color: #292929;
+}
+
+.destination-section-heading p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.featured-card {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 35px;
+    align-items: start;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.featured-gallery > a {
+    display: block;
+    height: 390px;
+}
+
+.featured-gallery > a img,
+.featured-thumbnails img,
+.destination-card-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.featured-gallery > a img {
+    border-radius: 8px;
+}
+
+.featured-thumbnails {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.featured-thumbnails a {
+    height: 125px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.featured-info h3 {
+    font-size: 32px;
+    color: #850000;
+    margin: 12px 0;
+}
+
+.featured-info > p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.destination-tag {
+    display: inline-block;
+    color: #9b2222;
+    background: #fff0f0;
+    padding: 6px 11px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.destination-meta {
+    margin: 18px 0;
+}
+
+.destination-meta p {
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.destination-meta i {
+    color: #900000;
+    width: 20px;
+}
+
+.info-panel {
+    background: #faf5f2;
+    border-left: 3px solid #900000;
+    border-radius: 5px;
+    padding: 15px 18px;
+    margin-top: 18px;
+}
+
+.info-panel h4 {
+    font-size: 14px;
+    margin: 10px 0;
+    color: #780000;
+}
+
+.info-panel h4:first-child {
+    margin-top: 0;
+}
+
+.info-panel p,
+.info-panel li {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.info-panel ul {
+    padding-left: 20px;
+    margin: 5px 0;
+}
+
+/* DESTINATION GRID */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.destination-card {
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(0,0,0,0.11);
+}
+
+.destination-card-gallery > a {
+    display: block;
+    height: 230px;
+    overflow: hidden;
+}
+
+.destination-card-gallery > a img {
+    transition: transform 0.4s ease;
+}
+
+.destination-card:hover .destination-card-gallery > a img {
+    transform: scale(1.04);
+}
+
+.card-thumbnails {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    padding: 5px;
+}
+
+.card-thumbnails a {
+    display: block;
+    height: 105px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.card-thumbnails img {
+    transition: transform 0.3s ease;
+}
+
+.card-thumbnails a:hover img {
+    transform: scale(1.08);
+}
+
+.destination-card-content {
+    padding: 20px;
+}
+
+.destination-card-content h3 {
+    color: #800000;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.destination-card-content > p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.destination-note {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+/* EXPANDABLE INFORMATION */
+
+.destination-details {
+    border-top: 1px solid #eee;
+    margin-top: 18px;
+    padding-top: 13px;
+}
+
+.destination-details summary {
+    cursor: pointer;
+    color: #900000;
+    font-size: 13px;
+    font-weight: 700;
+    list-style: none;
+}
+
+.destination-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.destination-details summary::after {
+    content: "+";
+    float: right;
+    font-size: 19px;
+}
+
+.destination-details[open] summary::after {
+    content: "−";
+}
+
+.details-content {
+    padding: 12px 0 3px;
+}
+
+.details-content h4 {
+    color: #800000;
+    font-size: 13px;
+    margin: 13px 0 6px;
+}
+
+.details-content p,
+.details-content li {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.details-content ul {
+    padding-left: 20px;
+}
+
+
+/* PHOTO LIGHTBOX */
+
+.destination-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,0.94);
+    justify-content: center;
+    align-items: center;
+    padding: 60px 70px;
+}
+
+.destination-lightbox.active {
+    display: flex;
+}
+
+.destination-lightbox > img {
+    max-width: 90%;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.destination-lightbox button {
+    position: absolute;
+    border: none;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    transition: background 0.2s;
+}
+
+.destination-lightbox button:hover {
+    background: #900000;
+}
+
+.lightbox-close {
+    top: 25px;
+    right: 30px;
+}
+
+.lightbox-prev {
+    left: 25px;
+    top: 50%;
+}
+
+.lightbox-next {
+    right: 25px;
+    top: 50%;
+}
+
+.lightbox-counter {
+    position: absolute;
+    bottom: 20px;
+    color: white;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .destination-intro {
+        padding: 45px 18px;
+    }
+
+    .destination-intro h2 {
+        font-size: 32px;
+    }
+
+    .featured-card {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .featured-gallery > a {
+        height: 280px;
+    }
+
+    .featured-info h3 {
+        font-size: 27px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-destination,
+    .other-destinations {
+        margin: 45px auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .destination-card-gallery > a {
+        height: 200px;
+    }
+
+    .card-thumbnails a {
+        height: 90px;
+    }
+
+    .destination-lightbox {
+        padding: 50px 15px;
+    }
+
+    .destination-lightbox > img {
+        max-width: 100%;
+    }
+
+    .lightbox-prev {
+        left: 8px;
+    }
+
+    .lightbox-next {
+        right: 8px;
+    }
+}
+
+
+/* =========================================
+   WHERE TO GO - SIMPLE DESIGN
+========================================= */
+
+.where-to-go {
+    background: #f1f1f1;
+    padding: 25px 20px 50px;
+    color: #444;
+}
+
+/* PAGE INTRO */
+
+.destination-intro {
+    background: transparent;
+    color:#900000;
+    padding: 15px 10px 30px;
+}
+
+.destination-eyebrow {
+    display: none;
+}
+
+.destination-intro h2 {
+    font-size: 28px;
+    margin: 5px 0 8px;
+    color: #900000;
+}
+
+.destination-intro p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* SECTION HEADINGS */
+
+.destination-section-heading {
+    margin-bottom: 22px;
+}
+
+.destination-section-heading span {
+    color: #e77b18;
+    font-size: 11px;
+}
+
+.destination-section-heading h2 {
+    color: #900000;
+    font-size: 25px;
+}
+
+.destination-section-heading p {
+    font-size: 13px;
+}
+
+/* FEATURED BELVEDERE */
+
+.featured-card {
+    background: white;
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.featured-gallery > a {
+    height: 320px;
+}
+
+.featured-info h3 {
+    color: #900000;
+    font-size: 25px;
+}
+
+.featured-info > p {
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.destination-tag {
+    background: #fff0df;
+    color: #c66b14;
+    font-size: 10px;
+}
+
+/* DESTINATION CARDS */
+
+.destination-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.destination-card {
+    background: white;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    transition: box-shadow 0.2s ease;
+}
+
+.destination-card:hover {
+    transform: none;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.10);
+}
+
+.destination-card-gallery > a {
+    height: 220px;
+}
+
+.card-thumbnails {
+    padding: 8px 18px;
+    gap: 8px;
+}
+
+.card-thumbnails a {
+    height: 115px;
+}
+
+.destination-card-content {
+    padding: 18px 20px 22px;
+}
+
+.destination-card-content h3 {
+    color: #900000;
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.destination-card-content > p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.destination-meta {
+    margin: 14px 0;
+}
+
+.destination-meta p {
+    font-size: 12px;
+    color: #555;
+}
+
+.destination-meta i {
+    color: #e77b18;
+}
+
+.destination-details {
+    border-top: 1px solid #eaeaea;
+    padding-top: 14px;
+}
+
+.destination-details summary {
+    color: #900000;
+    font-size: 12px;
+}
+
+.details-content {
+    border-top: 1px solid #eee;
+    margin-top: 12px;
+}
+
+.details-content h4 {
+    color: #900000;
+}
+
+/* INFORMATION PANELS */
+
+.info-panel {
+    background: #f8f8f8;
+    border-left: 3px solid #e77b18;
+}
+
+.info-panel h4 {
+    color: #900000;
+}
+
+/* LIGHTBOX */
+
+.destination-lightbox {
+    background: rgba(0,0,0,0.92);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .where-to-go {
+        padding: 20px 15px 40px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-card {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-gallery > a {
+        height: 260px;
+    }
+
+    .destination-card-gallery > a {
+        height: 220px;
+    }
+
+    .destination-section-heading h2 {
+        font-size: 22px;
+    }
+}
+
+
+/* ========================================
+   LOCAL EATS PAGE
+======================================== */
+
+.local-eats-page {
+    background: #f0f0f0;
+    padding: 25px 4% 50px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* PAGE HEADING */
+
+.local-eats-heading {
+    text-align: center;
+    margin-bottom: 27px;
+}
+
+.local-eats-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #900000;
+    margin: 0 0 8px;
+}
+
+.local-eats-heading p {
+    font-size: 13px;
+    color: #555;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* RESTAURANT GRID */
+
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* RESTAURANT CARD */
+
+.restaurant-card {
+    display: flex;
+    min-height: 156px;
+    background: white;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.12);
+}
+
+.restaurant-card:focus-visible {
+    outline: 3px solid #900000;
+    outline-offset: 3px;
+}
+
+/* ORANGE ICON PANEL */
+
+.restaurant-icon {
+    width: 85px;
+    min-width: 85px;
+    background: #ffa126;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 32px;
+}
+
+/* RESTAURANT DETAILS */
+
+.restaurant-info {
+    padding: 14px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.restaurant-info h2 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #900000;
+    margin: 0;
+}
+
+.restaurant-info p {
+    font-size: 11px;
+    line-height: 1.5;
+    color: #333;
+    margin: 0;
+}
+
+.restaurant-info span {
+    font-size: 10px;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    line-height: 1.4;
+}
+
+.restaurant-info span i {
+    color: #16a4d5;
+    width: 10px;
+    text-align: center;
+}
+
+/* ========================================
+   RESTAURANT GALLERY MODAL
+======================================== */
+
+.gallery-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+    padding: 25px 15px;
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-modal.active {
+    display: flex;
+}
+
+.gallery-modal-content {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 850px;
+    padding: 30px;
+    border-radius: 8px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.gallery-close {
+    position: absolute;
+    top: 10px;
+    right: 17px;
+    border: none;
+    background: none;
+    color: #555;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.gallery-modal-content h2 {
+    font-family: Georgia, serif;
+    color: #900000;
+    text-align: center;
+    font-size: 24px;
+    margin: 0 35px 10px;
+}
+
+.gallery-modal-content > p {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.gallery-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.gallery-images img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    background: #eee;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .restaurant-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .restaurant-card {
+        min-height: 145px;
+    }
+
+    .gallery-modal-content {
+        padding: 25px 18px;
+    }
+
+    .gallery-images img {
+        height: 190px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .local-eats-page {
+        padding: 22px 13px 40px;
+    }
+
+    .local-eats-heading h1 {
+        font-size: 29px;
+    }
+
+    .restaurant-icon {
+        width: 65px;
+        min-width: 65px;
+        font-size: 25px;
+    }
+
+    .restaurant-info {
+        padding: 12px 11px;
+    }
+
+    .restaurant-info h2 {
+        font-size: 15px;
+    }
+
+    .gallery-images {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-images img {
+        height: 220px;
+    }
+}
+
+
+/* ==============================
+   ACCESSIBILITY PAGE
+============================== */
+
+.accessibility-content {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 55px 30px 75px;
+}
+
+.accessibility-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-tag {
+    color: #b78a24;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.accessibility-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    color: #900000;
+    margin: 12px 0;
+}
+
+.accessibility-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+.travel-section {
+    margin-bottom: 55px;
+}
+
+.travel-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 18px;
+}
+
+.travel-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.land-icon {
+    background: #e7f1e7;
+    color: #900000;
+}
+
+.sea-icon {
+    background: #e5f1f8;
+    color: #247ba5;
+}
+
+.air-icon {
+    background: #fff1dc;
+    color: #b67b20;
+}
+
+.travel-title h2 {
+    color: #900000;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0 0 5px;
+}
+
+.travel-title p {
+    color: #888;
+    font-size: 13px;
+    margin: 0;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    background: #fff;
+    border: 1px solid #e9e9e9;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(0,0,0,.11);
+}
+
+.destination-cover {
+    height: 155px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: white;
+}
+
+.destination-cover i {
+    font-size: 42px;
+}
+
+.destination-cover span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.ozamiz-cover {
+    background: linear-gradient(135deg, #195b40, #76a77c);
+}
+
+.oroquieta-cover {
+    background: linear-gradient(135deg, #365d73, #83a9b6);
+}
+
+.pagadian-cover {
+    background: linear-gradient(135deg, #84632c, #d4ae64);
+}
+
+.dipolog-cover {
+    background: linear-gradient(135deg, #416b55, #9bbd83);
+}
+
+.cagayan-cover {
+    background: linear-gradient(135deg, #495b76, #9aabc2);
+}
+
+.sea-cover {
+    background: linear-gradient(135deg, #155b83, #69b5cb);
+}
+
+.destination-info {
+    padding: 20px;
+}
+
+.destination-info h3 {
+    color: #900000;
+    font-size: 18px;
+    margin: 0 0 9px;
+}
+
+.destination-info > p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 40px;
+    margin-bottom: 17px;
+}
+
+.travel-detail {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.travel-detail span {
+    background: #f0f5ef;
+    color: #900000;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.travel-detail i {
+    margin-right: 4px;
+}
+
+.schedule-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.schedule-info strong {
+    color: #900000;
+    margin-top: 5px;
+}
+
+.air-travel-panel {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    background: #f5f8f3;
+    border: 1px solid #e5ebdf;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.air-travel-panel > i {
+    font-size: 38px;
+    color: #b67b20;
+}
+
+.air-travel-panel h3 {
+    color: #900000;
+    margin: 0 0 8px;
+}
+
+.air-travel-panel p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.accessibility-note {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 45px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .accessibility-content {
+        padding: 35px 16px 50px;
+    }
+
+    .accessibility-heading h2 {
+        font-size: 29px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-cover {
+        height: 170px;
+    }
+
+    .air-travel-panel {
+        align-items: flex-start;
+        padding: 22px;
+    }
+}
+
+
+/* ADDITIONAL ACCESSIBILITY CARD STYLES */
+
+.dapitan-cover {
+    background: linear-gradient(135deg, #75523e, #c49a73);
+}
+
+.air-cover {
+    background: linear-gradient(135deg, #42577f, #91a9d0);
+}
+
+.destination-info h3 {
+    line-height: 1.4;
+    min-height: 45px;
+}
+
+.destination-info .travel-detail {
+    margin-top: 15px;
+}
+
+.schedule-info {
+    margin-top: 15px;
+}
+
+.schedule-info span {
+    display: block;
+}
+
+@media (max-width: 550px) {
+    .destination-info h3 {
+        min-height: auto;
+    }
+}
+
+
+/* ==================================
+   ACCESSIBILITY DESTINATION PHOTOS
+================================== */
+
+/* General photo styling */
+.destination-cover {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+/* Dark overlay for readable labels */
+.destination-cover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.05)
+    );
+}
+
+.destination-cover i {
+    display: none;
+}
+
+.destination-cover span {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-shadow: 0 2px 5px rgba(0,0,0,.7);
+    background: rgba(0,0,0,.25);
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+/* LAND TRAVEL */
+
+.ozamiz-cover {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/b/bc/Cotta_Fort_main_gate_and_historical_marker.jpg");
+}
+
+.oroquieta-cover {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/8/86/Oroquieta_City_Sea_Wall_-_Flickr.jpg");
+}
+
+.pagadian-cover {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/2/2b/Pagadian_Seaside_Boulevard%2C_Illana_Bay_top_view_%28Pagadian%2C_Zamboanga_Del_Sur%3B_10-13-2023%29.jpg");
+}
+
+.dipolog-cover {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/2/26/Dipolog_City_Boulevard.jpg");
+}
+
+.dapitan-cover {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/f/f9/Rizal_Shrine_at_Dapitan_City.jpg");
+}
+
+.cagayan-cover {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/8/87/CagayanDeOroCity.jpg");
+}
+
+
+/* SEA TRAVEL */
+
+.sea-cebu {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/a/ad/MV_Saint_Therese_of_Child_Jesus_2GO_Cebu_Port_%28Cebu_City%3B_01-09-2024%29.jpg");
+}
+
+.sea-manila {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/7/7e/Manila_North_Harbor_Pier_4%2C_MV_STC_2GO_night_view_%28Tondo%2C_Manila%3B_12-04-2023%29.jpg");
+}
+
+.sea-tubod {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/3/30/Port_of_Tubod_and_Poblacion.jpg");
+}
+
+.sea-mukas {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/c/cd/Panguil_Bay%2C_Ozamiz_with_ferry_and_bridge_project_%28Misamis_Occidental%3B_01-24-2024%29.jpg");
+}
+
+
+/* AIR TRAVEL */
+
+.air-ozamiz {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/7/7d/OzamizCityAirport.jpg");
+    background-position: center;
+}
+
+
+.air-pagadian {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/5/51/Pagadian_Airport_front.JPG");
+}
+
+.air-cdo {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/9/90/Laguindingan_airport.jpg");
+}
+
+.air-dipolog {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/6/63/Dipolog_Airport_%28Minaog%2C_Dipolog%2C_Zamboanga_Del_Norte%3B_10-17-2023%29.jpg");
+    background-position: center;
+}
+
+
+/* PHOTO CREDITS */
+.photo-credits {
+    margin-top: 25px;
+    padding: 15px 20px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    color: #777;
+    font-size: 12px;
+}
+
+.photo-credits summary {
+    color: #900000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.photo-credits ul {
+    padding-left: 20px;
+    line-height: 2;
+}
+
+.photo-credits a {
+    color: #176b36;
+    text-decoration: none;
+}
+
+.photo-credits a:hover {
+    text-decoration: underline;
+}
+
+.philippine-time {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+#ph-time {
+    font-weight: bold;
+}
+
+.people-first-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.people-first-container img {
+    width: 100px;
+    height: auto;
+}
+
+.philippine-time {
+    text-align: center;
+    font-size: 12px;
+    color: white;
+    line-height: 1.5;
+}
+
+#ph-time {
+    font-weight: bold;
+}
+
+
+/* =========================================
+   WHERE TO STAY PAGE
+========================================= */
+
+.where-to-stay-content {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 45px 25px 75px;
+}
+
+/* PAGE INTRODUCTION */
+
+.stay-intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.stay-intro .back-link {
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.stay-intro h2 {
+    color: #900000;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.stay-intro p {
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* ACCOMMODATION GRID */
+
+.stay-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: start;
+}
+
+/* ACCOMMODATION CARD */
+
+.stay-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stay-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* CARD HEADER */
+
+.stay-card-header {
+    padding: 24px 24px 15px;
+}
+
+.stay-category {
+    display: inline-block;
+    background: #fff0df;
+    color: #bd6b18;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.stay-card-header h3 {
+    color: #900000;
+    font-size: 22px;
+    margin: 0 0 12px;
+    line-height: 1.4;
+}
+
+.stay-card-header p {
+    color: #666;
+    font-size: 13px;
+    margin: 7px 0;
+    line-height: 1.6;
+}
+
+.stay-card-header p i {
+    color: #e58a24;
+    width: 18px;
+}
+
+.stay-card-header a {
+    color: #287a9b;
+    text-decoration: none;
+}
+
+.stay-card-header a:hover {
+    text-decoration: underline;
+}
+
+.stay-notice {
+    background: #fff5e7;
+    color: #a65e0c !important;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 15px !important;
+}
+
+/* PHOTO GALLERY */
+
+.stay-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    padding: 0 24px 20px;
+}
+
+.stay-gallery img {
+    display: block;
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.stay-gallery img:hover {
+    transform: scale(1.025);
+    opacity: 0.9;
+}
+
+/* PHOTO PLACEHOLDER */
+
+.stay-photo-placeholder {
+    grid-column: 1 / -1;
+    min-height: 180px;
+    background: #f3f5f0;
+    border: 1px dashed #b8c7b7;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #819080;
+}
+
+.stay-photo-placeholder i {
+    font-size: 35px;
+}
+
+.stay-photo-placeholder span {
+    font-size: 13px;
+}
+
+/* ROOM DETAILS */
+
+.stay-details {
+    padding: 20px 24px 25px;
+    border-top: 1px solid #eee;
+}
+
+.stay-details h4 {
+    color: #900000;
+    font-size: 15px;
+    margin: 5px 0 14px;
+}
+
+.stay-details h4 i {
+    color: #e58a24;
+    margin-right: 7px;
+}
+
+.room-rate {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 11px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 13px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.room-rate:last-of-type {
+    border-bottom: none;
+}
+
+.room-rate strong {
+    color: #900000;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.stay-extra-list {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.stay-extra-list li {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.8;
+    padding-left: 3px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .where-to-stay-content {
+        padding: 30px 16px 50px;
+    }
+
+    .stay-intro h2 {
+        font-size: 25px;
+    }
+
+    .stay-list {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .stay-card-header {
+        padding: 20px 18px 12px;
+    }
+
+    .stay-card-header h3 {
+        font-size: 20px;
+    }
+
+    .stay-gallery {
+        padding: 0 18px 18px;
+        gap: 8px;
+    }
+
+    .stay-gallery img {
+        height: 135px;
+    }
+
+    .stay-details {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .stay-gallery img {
+        height: 115px;
+    }
+
+    .room-rate {
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .room-rate strong {
+        font-size: 12px;
+    }
+}
+
+
+/* ========================================
+   CONTACT PAGE
+======================================== */
+
+.contact-page {
+    background: #eee;
+    padding: 25px 4% 55px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #111;
+}
+
+/* MAIN HEADING */
+
+.contact-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #900000;
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+.contact-heading hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 0 0 17px;
+}
+
+/* GENERAL CONTACT INFORMATION */
+
+.general-contact {
+    padding-bottom: 35px;
+    border-bottom: 1px solid #ccc;
+}
+
+.general-contact h2 {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0 0 14px;
+    text-align: center;
+}
+
+.general-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.general-contact-item {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.general-contact-item > i {
+    display: block;
+    color: #900000;
+    font-size: 36px;
+    margin-bottom: 3px;
+}
+
+.general-contact-item p {
+    margin: 0;
+}
+
+.general-contact-item a,
+.directory-entry a,
+.emergency-entry a {
+    color: #009bd5;
+    text-decoration: none;
+}
+
+.general-contact-item a:hover,
+.directory-entry a:hover,
+.emergency-entry a:hover {
+    color: #f36b21;
+    text-decoration: underline;
+}
+
+.general-contact-item .cellphone-label {
+    margin-top: 20px;
+}
+
+
+/* DIRECTORY */
+
+.directory-section {
+    padding: 17px 0 35px;
+    border-bottom: 1px solid #ccc;
+}
+
+.directory-section > h2,
+.emergency-section > h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #900000;
+    margin: 0 0 12px;
+}
+
+/* THREE-COLUMN DIRECTORY */
+
+.directory-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-flow: row;
+    column-gap: 35px;
+    row-gap: 30px;
+}
+
+.directory-entry {
+    font-size: 12px;
+    line-height: 1.65;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.directory-entry strong {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 1px;
+}
+
+.directory-entry p {
+    margin: 0;
+}
+
+.directory-entry a {
+    overflow-wrap: anywhere;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .directory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 25px;
+        row-gap: 25px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+    .directory-grid {
+        grid-template-columns: 1fr;
+        row-gap: 22px;
+    }
+}
+
+
+/* EMERGENCY HOTLINES */
+
+.emergency-section {
+    padding-top: 22px;
+}
+
+.emergency-section > h2 {
+    margin-bottom: 18px;
+}
+
+.emergency-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 35px;
+    row-gap: 30px;
+}
+
+.emergency-entry {
+    font-size: 12px;
+    line-height: 1.65;
+    min-width: 0;
+}
+
+.emergency-entry strong {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+.emergency-entry p {
+    margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .directory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-flow: row;
+        column-gap: 25px;
+        row-gap: 25px;
+    }
+
+    .emergency-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 25px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .contact-page {
+        padding: 22px 16px 40px;
+    }
+
+    .contact-heading h1,
+    .directory-section > h2,
+    .emergency-section > h2 {
+        font-size: 30px;
+    }
+
+    .general-contact-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .general-contact-item > i {
+        font-size: 30px;
+    }
+
+    .directory-grid,
+    .emergency-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        grid-auto-flow: row;
+        row-gap: 22px;
+    }
+
+    .directory-section {
+        padding-bottom: 28px;
+    }
+
+}
